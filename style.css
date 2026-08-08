@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: linear-gradient(135deg, #66ea7a, #4b68a2);
+}
+
+
+/* Calculator */
+
+.calculator {
+    width: 350px;
+    padding: 20px;
+
+    border-radius: 25px;
+
+    background: #1e1e2f;
+
+    box-shadow:
+        0 20px 50px rgba(235, 231, 231, 0.35);
+}
+
+
+/* Header */
+
+.calculator-header {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.calculator-header h1 {
+    color: white;
+    font-size: 24px;
+}
+
+.calculator-header p {
+    color: #aaa;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+
+/* Display */
+
+.display {
+    min-height: 100px;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border-radius: 15px;
+
+    background: #11111d;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    align-items: flex-end;
+
+    overflow: hidden;
+}
+
+#previous-display {
+    min-height: 25px;
+
+    color: #888;
+
+    font-size: 16px;
+
+    margin-bottom: 5px;
+}
+
+#current-display {
+    color: white;
+
+    font-size: 40px;
+
+    font-weight: bold;
+
+    max-width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* Buttons */
+
+.buttons {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+button {
+    height: 65px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    color: white;
+
+    background: #2d2d44;
+
+    transition: 0.15s;
+}
+
+
+/* Hover */
+
+button:hover {
+    background: #41415d;
+
+    transform: translateY(-2px);
+}
+
+
+/* Click */
+
+button:active {
+    transform: scale(0.95);
+}
+
+
+/* Operators */
+
+.operator {
+    background: #2200ff;
+}
+
+.operator:hover {
+    background: #ffad32;
+}
+
+
+/* Function buttons */
+
+.function {
+    background: #55556d;
+}
+
+.function:hover {
+    background: #6a6a85;
+}
+
+
+/* Equal button */
+
+.equals {
+    grid-row: span 2;
+
+    background: #28a745;
+}
+
+.equals:hover {
+    background: #35bd56;
+}
+
+
+/* Zero button */
+
+.zero {
+    grid-column: span 2;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 400px) {
+
+    .calculator {
+        width: 90%;
+        padding: 15px;
+    }
+
+    button {
+        height: 60px;
+    }
+
+    #current-display {
+        font-size: 32px;
+    }
+}
